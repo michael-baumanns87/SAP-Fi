@@ -13,7 +13,10 @@
 1. SAP Fiori Launchpad oeffnen. In der Windows-Suche nach `T41` suchen.
 2. Mit `TS4FI-##` und Passwort `Welcome1` anmelden.
 3. Unter Fiori-Suche die geforderten Apps suchen.
-4. Bei SAP-GUI-Schritten den Anwendungsbereich **SAP Reference IMG** verwenden.
+4. Bei Customizing-Schritten den **SAP Reference IMG** über Transaktion `SPRO`
+   öffnen. Die jeweils verwendete Transaktion ist bei jedem IMG-Pfad angegeben;
+   wenn kein direkter Transaktionscode genannt ist, `SPRO` starten und dem
+   aufgeführten IMG-Pfad folgen.
 
 ---
 
@@ -23,9 +26,9 @@
 
 **Buchungskreis:** `TA##`
 
-1. SAP Reference IMG öffnen:
+1. SAP Reference IMG öffnen. **Transaktion: `SPRO`**
    **Financial Accounting -> General Ledger Accounting -> Document**
-2. Nummernkreis pflegen:
+2. Nummernkreis pflegen. **Transaktion: `FBN1`** (alternativ über `SPRO`):
    **Document -> Document Number Ranges -> Define Document Number Ranges**
 3. `TA##` auswählen.
 4. **Change Intervals** öffnen.
@@ -39,7 +42,7 @@
    - Kennzeichen: **Extern**
 8. Nummernkreis sichern und die Transport-/Warnmeldungen bestaetigen.
 
-9. Belegarten definieren:
+9. Belegarten definieren. **Transaktion: `OBA7`** (alternativ über `SPRO`):
    **Document -> Document Types -> Define Document Types**
 10. Neue Eintraege anlegen:
     - Belegart: `##`
@@ -56,7 +59,7 @@
 
 ### 3.2 Belegaufteilung
 
-1. SAP Reference IMG:
+1. SAP Reference IMG öffnen. **Transaktion: `SPRO`**
    **Financial Accounting -> General Ledger Accounting -> Business Transactions ->
    Document Splitting -> Classify Document Types for Document Splitting**
 2. Belegart `##` positionieren.
@@ -113,7 +116,7 @@
 
 ### 4.1 Wertberichtigungsschlüssel
 
-1. SAP Reference IMG:
+1. SAP Reference IMG öffnen. **Transaktion: `SPRO`**
    **Financial Accounting -> Accounts Receivable and Accounts Payable ->
    Business Transactions -> Closing -> Valuation -> Define Valuation Keys**
    Der genaue englische Pfad kann je nach Systembild leicht abweichen.
@@ -232,7 +235,7 @@ werden genau diese Dokumentnummern eingegrenzt.
 
 ### 5.3 Bankbestimmung
 
-1. SAP Reference IMG:
+1. SAP Reference IMG öffnen. **Transaktion: `FBZP`** (alternativ über `SPRO`):
    **Financial Accounting -> Accounts Receivable and Accounts Payable ->
    Business Transactions -> Outgoing Payments -> Automatic Outgoing Payments ->
    Payment Method/Bank Selection for the Payment Program**
@@ -283,7 +286,8 @@ werden genau diese Dokumentnummern eingegrenzt.
 
 ### 6.1 Buchungskreis fuer Anlagenbuchhaltung konfigurieren
 
-1. SAP Reference IMG / **Manage Your Solution** öffnen.
+1. SAP Reference IMG über **Transaktion `SPRO`** oder **Manage Your Solution**
+   öffnen.
 2. SAP-Quellpfad fuer Anlagenbuchhaltung:
    **Financial Accounting -> Asset Accounting -> Organizational Structures
    -> Copy Reference Chart of Depreciation/Company Code**
@@ -328,7 +332,7 @@ werden genau diese Dokumentnummern eingegrenzt.
 
 ### 7.1 Buchungskreis anlegen
 
-1. SAP Reference IMG:
+1. SAP Reference IMG öffnen. **Transaktion: `OX02`** (alternativ über `SPRO`):
    **Enterprise Structure -> Definition -> Financial Accounting ->
    Define, Copy, Delete, Check Company Code**
 2. Buchungskreis `GR##` anlegen.
@@ -342,7 +346,7 @@ werden genau diese Dokumentnummern eingegrenzt.
 
 ### 7.2 Kontengruppe und Nummernkreis
 
-1. SAP Reference IMG:
+1. SAP Reference IMG öffnen. **Transaktion: `OBD4`** (alternativ über `SPRO`):
    **Financial Accounting -> General Ledger Accounting -> G/L Accounts ->
    Master Data -> Preparations -> Define Account Groups with Screen Layout**
 2. Kontengruppe `AE##` anlegen.
